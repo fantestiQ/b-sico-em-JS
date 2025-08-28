@@ -1,0 +1,33 @@
+console.log("Condicionais");
+const listaDeDestinos = new Array(
+    "Salvador",
+    "São Paulo",
+    "Rio de Janeiro");
+
+    console.log(listaDeDestinos);
+
+    const idadeComprador = 12;
+    let estaAcompanhado = false;
+    let passagemComprada = false;
+    let habilitadoParaViagem = false;
+
+    if(idadeComprador >= 18 || estaAcompanhado){
+        console.log("Comprando passagem...");
+        listaDeDestinos.splice(1,1); 
+        console.log(listaDeDestinos);
+        console.log("\n Passagem comprada com sucesso!");
+        passagemComprada = true;
+        habilitadoParaViagem = true;   
+        console.log("\n Você está habilitado!");
+    }else{console.log("Comprador menor de idade");  console.log("Você não está habilitado!");}
+    console.log(listaDeDestinos); 
+
+    if(passagemComprada && habilitadoParaViagem){console.log("Boa viagem!");}
+
+/*console.log("\n Operadores lógicos");
+console.log(idadeComprador > 18);
+console.log(idadeComprador < 18);
+console.log(idadeComprador >= 18);
+console.log(idadeComprador <= 18);
+console.log(idadeComprador == 18);
+console.log(idadeComprador != 18);*/

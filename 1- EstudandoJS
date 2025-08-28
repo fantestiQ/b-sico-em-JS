@@ -1,0 +1,19 @@
+const idade = 18;
+
+console.log(idade);
+console.log("Olá mundo");
+
+
+console.log ("\n Concatenação");
+console.log("idade + 2: " + idade + 2);
+
+console.log("\n Somando"); 
+const idadeSomada = idade + 2;
+console.log("idade + 2:  " + idadeSomada);
+
+console.log("\n Subtraindo");
+console.log("idade - 2: " + idade - 2); // NaN
+console.log("idade - 2:  " + (idade - 2));
+
+const idadeSubtraida = idade - 2;
+console.log("idade - 2: " + idadeSubtraida);

@@ -1,0 +1,5 @@
+const idade = 20;
+const nome = "João";
+
+console.log("idade: "+idade);
+console.log("nome: "+nome);
